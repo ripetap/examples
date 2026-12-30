@@ -1,13 +1,13 @@
 @main
 
-redis #github.com/xu-language/packages/redis
-memcached #github.com/xu-language/packages/memcached
-nats #github.com/xu-language/packages/nats
-mqtt #github.com/xu-language/packages/mqtt
-elasticsearch #github.com/xu-language/packages/elasticsearch
-s3 #github.com/xu-language/packages/s3
-sqlite #github.com/xu-language/packages/sqlite
-postgres #github.com/xu-language/packages/postgres
+redis #github.com/ripetap/packages/redis
+memcached #github.com/ripetap/packages/memcached
+nats #github.com/ripetap/packages/nats
+mqtt #github.com/ripetap/packages/mqtt
+elasticsearch #github.com/ripetap/packages/elasticsearch
+s3 #github.com/ripetap/packages/s3
+sqlite #github.com/ripetap/packages/sqlite
+postgres #github.com/ripetap/packages/postgres
 #database/sql
 #time
 
