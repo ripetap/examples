@@ -1,10 +1,10 @@
 @main
 
-fm #"github.com/ripetap/nexus/foundation/math"
-gltf #"github.com/ripetap/nexus/formats/gltf"
-stl #"github.com/ripetap/nexus/formats/stl"
-modeling #"github.com/ripetap/nexus/modeling"
-rm #"github.com/ripetap/nexus/resources/modeling"
+fm #"github.com/nouoxu/nexus/foundation/math"
+gltf #"github.com/nouoxu/nexus/formats/gltf"
+stl #"github.com/nouoxu/nexus/formats/stl"
+modeling #"github.com/nouoxu/nexus/modeling"
+rm #"github.com/nouoxu/nexus/resources/modeling"
 
 fn translate_mat4(x f64, y f64, z f64) fm.Mat4 {
     << fm.Mat4{

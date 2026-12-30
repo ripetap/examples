@@ -2,10 +2,10 @@
 
 #math
 #strconv
-mixer #"github.com/ripetap/nexus/audio/mixer"
-fm #"github.com/ripetap/nexus/foundation/math"
-physics3d #"github.com/ripetap/nexus/physics3d"
-pcm #"github.com/ripetap/nexus/resources/audio"
+mixer #"github.com/nouoxu/nexus/audio/mixer"
+fm #"github.com/nouoxu/nexus/foundation/math"
+physics3d #"github.com/nouoxu/nexus/physics3d"
+pcm #"github.com/nouoxu/nexus/resources/audio"
 
 fn fmt_f(v f64) string {
     << strconv.format_float(v, 102, 2) >>> (err) {

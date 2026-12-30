@@ -3,9 +3,9 @@
 #math
 #strconv
 #strings
-bt #"github.com/ripetap/nexus/ai/bt"
-fm #"github.com/ripetap/nexus/foundation/math"
-nav #"github.com/ripetap/nexus/navigation"
+bt #"github.com/nouoxu/nexus/ai/bt"
+fm #"github.com/nouoxu/nexus/foundation/math"
+nav #"github.com/nouoxu/nexus/navigation"
 
 fn fmt_f(v f64) string {
     << strconv.format_float(v, 102, 2) >>> (err) {

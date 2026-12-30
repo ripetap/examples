@@ -2,12 +2,12 @@
 
 #os
 #os/mmap
-color #"github.com/ripetap/xum/core/color"
-media #"github.com/ripetap/xum/core/media"
-rational #"github.com/ripetap/xum/core/rational"
-mhash #"github.com/ripetap/xum/format/hash"
-inspect #"github.com/ripetap/xum/format/inspect"
-mp4 #"github.com/ripetap/xum/format/mp4"
+color #"github.com/nouoxu/xum/core/color"
+media #"github.com/nouoxu/xum/core/media"
+rational #"github.com/nouoxu/xum/core/rational"
+mhash #"github.com/nouoxu/xum/format/hash"
+inspect #"github.com/nouoxu/xum/format/inspect"
+mp4 #"github.com/nouoxu/xum/format/mp4"
 
 fn remove_quiet(p string) {
     os.remove(p) >>> (err) {

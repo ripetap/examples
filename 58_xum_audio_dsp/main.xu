@@ -3,9 +3,9 @@
 #math
 #os
 #strconv
-beats #"github.com/ripetap/xum/dsp/beats"
-loudness #"github.com/ripetap/xum/dsp/loudness"
-wav #"github.com/ripetap/xum/format/wav"
+beats #"github.com/nouoxu/xum/dsp/beats"
+loudness #"github.com/nouoxu/xum/dsp/loudness"
+wav #"github.com/nouoxu/xum/format/wav"
 
 fn fmt_f(v f64) string {
     << strconv.format_float(v, 102, 2) >>> (err) {
