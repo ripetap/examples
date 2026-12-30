@@ -1,5 +1,5 @@
 module: example/draw
 version: !ver 1.2.0
-xu: !ver 0.21.3
+xu: !ver 0.21.7
 require:
   "github.com/ripetap/examples/ui_demo": file:../shared
